@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sunrise Boys PG – PGFinder</title>
+    <link rel="stylesheet" href="style1.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Syne:wght@400;500;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-house-chimney"></i></span>
+                PG<span class="logo-accent">Finder</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="listings.html" class="active">Browse PGs</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="login.html" class="btn btn-ghost">Login</a>
+                <a href="listings.html" class="btn btn-primary">List Your PG</a>
+            </div>
+            <button class="hamburger" onclick="toggleMenu()"><i class="fa-solid fa-bars"></i></button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html">Home</a>
+            <a href="listings.html">Browse PGs</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container detail-container">
+        <a href="listings.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to Listings</a>
+
+        <!-- PHOTO GALLERY -->
+        <div class="detail-gallery">
+            <div class="gallery-main" style="background:linear-gradient(135deg,#667eea,#764ba2)">
+                <div class="gallery-art">🏠</div>
+                <!-- <div class="gallery-overlay">
+                    <span><i class="fa-solid fa-images"></i> View All Photos</span>
+                </div> -->
+            </div>
+            <div class="gallery-thumbs">
+                <div class="thumb" style="background:linear-gradient(135deg,#764ba2,#667eea)">
+                    <div style="font-size:2rem">🛏️</div>
+                </div>
+                <div class="thumb" style="background:linear-gradient(135deg,#f093fb,#764ba2)">
+                    <div style="font-size:2rem">🚿</div>
+                </div>
+                <div class="thumb" style="background:linear-gradient(135deg,#667eea,#f093fb)">
+                    <div style="font-size:2rem">🍽️</div>
+                </div>
+                <div class="thumb more-thumb"><span>+8 more</span></div>
+            </div>
+        </div>
+
+        <div class="detail-layout">
+            <!-- LEFT -->
+            <div class="detail-main">
+                <div class="detail-header">
+                    <div>
+                        <div class="pg-badge boys" style="display:inline-block;margin-bottom:10px">Boys Only</div>
+                        <h1 class="detail-title">Kk pg</h1>
+                        <p class="pg-loc large"><i class="fa-solid fa-location-dot"></i> 733C+6FF, Raghav Vatika, Shahid Smarak, Sohna, Sohna Rural, Haryana 122103</p>
+                    </div>
+                    <div class="detail-rating">
+                        <div class="big-rating"><i class="fa-solid fa-star"></i> 4.6</div>
+                        <small>128 reviews</small>
+                    </div>
+                </div>
+
+                <!-- PRICING TABLE -->
+                <div class="detail-section">
+                    <h2>Room Options & Pricing</h2>
+                    <div class="pricing-table">
+                        <div class="pricing-row header">
+                            <span>Room Type</span><span>Occupancy</span><span>Rent/Month</span><span>Availability</span>
+                        </div>
+                        <div class="pricing-row">
+                            <span>Single Room</span><span>1 Person</span><span
+                                class="price-highlight">₹₹6,700</span><span class="avail">2 Available</span>
+                        </div>
+                        <div class="pricing-row">
+                            <span>Double Sharing</span><span>2 Persons</span><span
+                                class="price-highlight">₹6,300</span><span class="avail">3 Available</span>
+                        </div>
+                        <div class="pricing-row">
+                            <span>Triple Sharing</span><span>3 Persons</span><span
+                                class="price-highlight">₹5,500</span><span class="avail">1 Available</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AMENITIES -->
+                <div class="detail-section">
+                    <h2>Amenities</h2>
+                    <div class="amenities-grid">
+                        <div class="amenity"><i class="fa-solid fa-wifi"></i><span>High-Speed WiFi</span></div>
+                        <div class="amenity"><i class="fa-solid fa-utensils"></i><span>3 Meals/Day</span></div>
+                        <div class="amenity"><i class="fa-solid fa-snowflake"></i><span>Air Conditioning</span></div>
+                        <div class="amenity"><i class="fa-solid fa-shield-halved"></i><span>24/7 Security</span></div>
+                        <div class="amenity"><i class="fa-solid fa-shirt"></i><span>Laundry Service</span></div>
+                        <div class="amenity"><i class="fa-solid fa-broom"></i><span>Housekeeping</span></div>
+                        <div class="amenity"><i class="fa-solid fa-bolt"></i><span>Power Backup</span></div>
+                        <div class="amenity"><i class="fa-solid fa-tv"></i><span>Smart TV</span></div>
+                        <div class="amenity"><i class="fa-solid fa-book"></i><span>Study Room</span></div>
+                        <div class="amenity"><i class="fa-solid fa-droplet"></i><span>RO Water</span></div>
+                    </div>
+                </div>
+
+                <!-- DESCRIPTION -->
+                <div class="detail-section">
+                    <h2>About this PG</h2>
+                    <p class="detail-desc">Golden Glow PG is a modern and comfortable PG located in the lively area of
+                        Bandra West, Mumbai. Perfect for students and working professionals, it provides a safe, clean,
+                        and community-driven living experience with all essential amenities.</p>
+                    <p class="detail-desc">The property is conveniently located near major roads and public transport,
+                        ensuring easy connectivity. Residents enjoy freshly prepared meals, well-maintained rooms, and a
+                        friendly environment designed for hassle-free living.</p>
+                </div>
+
+                <!-- RULES -->
+                <div class="detail-section">
+                    <h2>House Rules</h2>
+                    <ul class="rules-list">
+                        <li><i class="fa-solid fa-circle-check"></i> Entry permitted till 11:00 PM</li>
+                        <li><i class="fa-solid fa-circle-check"></i> No smoking/alcohol on premises</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Visitors allowed in common area till 8 PM</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Minimum stay: 3 months</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Security deposit: 1 month rent</li>
+                    </ul>
+                </div>
+
+                <!-- REVIEWS -->
+                <div class="detail-section">
+                    <h2>Resident Reviews</h2>
+                    <div class="reviews-list">
+                        <div class="review">
+                            <div class="review-header">
+                                <div class="testi-avatar" style="background:#667eea">A</div>
+                                <div>
+                                    <strong>Arjun K.</strong>
+                                    <div class="review-stars"><i class="fa-solid fa-star"></i><i
+                                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                </div>
+                                <small style="margin-left:auto;color:#888">2 months ago</small>
+                            </div>
+                            <p>Great place to live! Food is excellent and the owner is very cooperative. Highly
+                                recommend for IT professionals.</p>
+                        </div>
+                        <div class="review">
+                            <div class="review-header">
+                                <div class="testi-avatar" style="background:#f5576c">M</div>
+                                <div>
+                                    <strong>Mayank S.</strong>
+                                    <div class="review-stars"><i class="fa-solid fa-star"></i><i
+                                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                            class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div>
+                                </div>
+                                <small style="margin-left:auto;color:#888">4 months ago</small>
+                            </div>
+                            <p>Good location, very close to metro. WiFi could be better but overall a great experience.
+                                Clean rooms and friendly staff.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CONTACT CARD -->
+            <aside class="detail-sidebar">
+                <div class="contact-card">
+                    <div class="contact-price">₹6,300 <span>/month</span></div>
+                    <p style="color:#888;font-size:14px;margin-bottom:16px">Double sharing onwards</p>
+                    <div class="owner-info">
+                        <div class="testi-avatar" style="background:#667eea;width:48px;height:48px;font-size:18px">R
+                        </div>
+                        <div>
+                            <strong>Virat Singh</strong><br />
+                            <small>Owner Usually responds in 30 Min</small>
+                        </div>
+                    </div>
+                    <a href="tel:+919876543210" class="btn btn-primary full-w contact-btn">
+                        <i class="fa-solid fa-phone"></i> Call Owner
+                    </a>
+                    <a href="https://web.whatsapp.com/" class="btn btn-ghost full-w contact-btn" style="margin-top:10px">
+                        <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                    </a>
+                    <!-- <a href="contact.html" class="btn btn-ghost full-w contact-btn" style="margin-top:10px">
+                        <i class="fa-solid fa-envelope"></i> Send Message
+                    </a> -->
+                    <div class="contact-note"><i class="fa-solid fa-shield-halved"></i> Verified Owner · No Broker Fee
+                    </div>
+                </div>
+
+                <div class="map-placeholder">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    <p>Haryana 122103</p>
+                    <a href="https://www.google.com/maps/place/Kk+pg/@28.2531586,77.0712429,17z/data=!3m1!4b1!4m6!3m5!1s0x390d257733afc0d3:0xbedd0a6627a4683b!8m2!3d28.2531586!4d77.0712429!16s%2Fg%2F11txdynxyt!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyMi4wIKXMDSoASAFQAw%3D%3D" class="btn btn-ghost full-w" style="margin-top:12px">View on Map</a>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom" style="border:none;padding:24px 0">
+                <p>© 2025 PGFinder. Made with ❤️ for students & professionals across India.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

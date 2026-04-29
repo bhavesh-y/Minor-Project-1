@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us – PGFinder</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Syne:wght@400;500;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-icon"><i class="fa-solid fa-house-chimney"></i></span>
+      PG<span class="logo-accent">Finder</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="listings.html">Browse PGs</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="login.html" class="btn btn-ghost">Login</a>
+      <a href="listings.html" class="btn btn-primary">List Your PG</a>
+    </div>
+    <button class="hamburger" onclick="toggleMenu()"><i class="fa-solid fa-bars"></i></button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a><a href="listings.html">Browse PGs</a>
+    <a href="about.html">About</a><a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<div class="page-hero mini">
+  <h1>About PGFinder</h1>
+  <p>Our story, mission and the team behind it</p>
+</div>
+
+<div class="container about-container">
+  <div class="about-mission">
+    <div class="about-text">
+      <p class="section-tag">Our Mission</p>
+      <h2>Making PG Search Stress-Free & Broker-Free</h2>
+      <p>PGFinder was born out of a simple frustration — finding a paying guest accommodation in India is needlessly hard, expensive, and full of intermediaries who add no real value. We set out to change that.</p>
+      <p>Our platform directly connects tenants with PG owners, eliminating brokers and hidden fees. We verify every listing to ensure safety and accuracy, so you can trust what you see.</p>
+      <div class="about-stats">
+        <div class="a-stat"><span>50K+</span><small>Happy Residents</small></div>
+        <div class="a-stat"><span>12K+</span><small>Verified PGs</small></div>
+        <div class="a-stat"><span>50+</span><small>Cities</small></div>
+        <div class="a-stat"><span>₹0</span><small>Broker Fee</small></div>
+      </div>
+    </div>
+    <div class="about-img-block">
+      <div class="about-img-art">
+        <div class="blob blob-1" style="opacity:0.3"></div>
+        <div style="font-size:8rem;text-align:center;position:relative;z-index:1">🏡</div>
+        <p style="text-align:center;font-size:1.2rem;font-weight:600;position:relative;z-index:1">Your home away from home</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="values-section">
+    <h2 style="text-align:center;margin-bottom:40px">Our Values</h2>
+    <div class="values-grid">
+      <div class="value-card"><i class="fa-solid fa-shield-halved"></i><h3>Trust & Safety</h3><p>Every PG is physically verified by our team before being listed on the platform.</p></div>
+      <div class="value-card"><i class="fa-solid fa-handshake"></i><h3>Transparency</h3><p>No hidden charges. Prices shown are final. Owners are always verified.</p></div>
+      <div class="value-card"><i class="fa-solid fa-bolt"></i><h3>Speed</h3><p>Find and move into your PG in as little as 48 hours — we make it that fast.</p></div>
+      <div class="value-card"><i class="fa-solid fa-heart"></i><h3>Community</h3><p>We're building more than a platform — a community of happy, connected residents.</p></div>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom" style="border:none;padding:24px 0">
+      <p>© 2025 PGFinder. Made with ❤️ for students & professionals across India.</p>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

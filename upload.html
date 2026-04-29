@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Upload PG</title>
+<link rel="stylesheet" href="auth.css">
+</head>
+<body>
+<div class="container">
+<h2>Upload PG</h2>
+
+<input id="name" placeholder="PG Name">
+<input id="file" placeholder="Details file name">
+<button onclick="addPG()">Add PG</button>
+
+<script>
+function addPG(){
+ let name=document.getElementById('name').value;
+ let file=document.getElementById('file').value;
+ let data=JSON.parse(localStorage.getItem('pgs')||'[]');
+ data.push({name, file});
+ localStorage.setItem('pgs', JSON.stringify(data));
+ alert("PG Added");
+}
+</script>
+
+</div>
+</body>
+</html>

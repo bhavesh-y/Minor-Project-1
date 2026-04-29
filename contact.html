@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact – PGFinder</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Syne:wght@400;500;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-icon"><i class="fa-solid fa-house-chimney"></i></span>
+      PG<span class="logo-accent">Finder</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="listings.html">Browse PGs</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="login.html" class="btn btn-ghost">Login</a>
+      <a href="listings.html" class="btn btn-primary">List Your PG</a>
+    </div>
+    <button class="hamburger" onclick="toggleMenu()"><i class="fa-solid fa-bars"></i></button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a><a href="listings.html">Browse PGs</a>
+    <a href="about.html">About</a><a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<div class="page-hero mini">
+  <h1>Get in Touch</h1>
+  <p>We're here to help you find your perfect PG</p>
+</div>
+
+<div class="container contact-container">
+  <div class="contact-layout">
+    <div class="contact-info">
+      <h2>Contact Information</h2>
+      <p>Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+      <div class="contact-item"><i class="fa-solid fa-envelope"></i><div><strong>Email</strong><p>hello@pgfinder.in</p></div></div>
+      <div class="contact-item"><i class="fa-solid fa-phone"></i><div><strong>Phone</strong><p>+91 98765 43210</p></div></div>
+      <div class="contact-item"><i class="fa-solid fa-clock"></i><div><strong>Hours</strong><p>Mon–Sat, 9 AM – 7 PM</p></div></div>
+      <div class="contact-item"><i class="fa-solid fa-location-dot"></i><div><strong>Office</strong><p>Sector 44, Gurugram, Haryana 122003</p></div></div>
+      <div class="socials" style="margin-top:28px">
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <div class="contact-form-box">
+      <h2>Send a Message</h2>
+      <div id="formSuccess" class="form-success hidden">
+        <i class="fa-solid fa-circle-check"></i>
+        <h3>Message sent!</h3>
+        <p>We'll get back to you within 24 hours.</p>
+      </div>
+      <div id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" placeholder="John" id="fname"/>
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" placeholder="Doe" id="lname"/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="john@example.com" id="email"/>
+        </div>
+        <div class="form-group">
+          <label>Subject</label>
+          <select id="subject">
+            <option>General Inquiry</option>
+            <option>List My PG</option>
+            <option>Report a Listing</option>
+            <option>Technical Support</option>
+            <option>Partnership</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea placeholder="Write your message here..." rows="5" id="message"></textarea>
+        </div>
+        <button class="btn btn-primary full-w" onclick="submitForm()" style="font-size:16px;padding:14px">
+          <i class="fa-solid fa-paper-plane"></i> Send Message
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom" style="border:none;padding:24px 0">
+      <p>© 2025 PGFinder. Made with ❤️ for students & professionals across India.</p>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PG Finder – Find Your Perfect PG</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Syne:wght@400;500;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-house-chimney"></i></span>
+        PG<span class="logo-accent">Finder</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="listings.html">Browse PGs</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="login.html" class="btn btn-ghost">Login</a>
+        <a href="listings.html" class="btn btn-primary">List Your PG</a>
+      </div>
+      <button class="hamburger" onclick="toggleMenu()"><i class="fa-solid fa-bars"></i></button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="listings.html">Browse PGs</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html">Login</a>
+    </div>
+    <!-- <a href="upload.html">Upload PG</a></nav> -->
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+        <div class="grid-lines"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-tag"><i class="fa-solid fa-location-dot"></i> Trusted by 50,000+ students & professionals</div>
+        <h1 class="hero-title">Find Your <span class="highlight">Perfect PG</span><br />Without Broker Fees</h1>
+        <p class="hero-sub">Search from thousands of verified paying guest accommodations. Zero brokerage. Direct owner
+          contact. Move in hassle-free.</p>
+
+        <!-- SEARCH BAR -->
+        <div class="search-box">
+          <div class="search-inner">
+            <div class="search-field">
+              <i class="fa-solid fa-location-dot"></i>
+              <input type="text" id="cityInput" placeholder="City, locality or landmark..." />
+            </div>
+            <div class="search-divider"></div>
+            <div class="search-field">
+              <i class="fa-solid fa-venus-mars"></i>
+              <select id="genderFilter">
+                <option value="">Any Gender</option>
+                <option value="boys">Boys</option>
+                <option value="girls">Girls</option>
+                <option value="unisex">Unisex</option>
+              </select>
+            </div>
+            <div class="search-divider"></div>
+            <div class="search-field">
+              <i class="fa-solid fa-indian-rupee-sign"></i>
+              <select id="budgetFilter">
+                <option value="">Any Budget</option>
+                <option value="5000">Under ₹5,000</option>
+                <option value="10000">Under ₹10,000</option>
+                <option value="15000">Under ₹15,000</option>
+              </select>
+            </div>
+            <button class="search-btn" onclick="searchPGs()">
+              <i class="fa-solid fa-magnifying-glass"></i> Search
+            </button>
+          </div>
+          <div id="searchResults" class="search-dropdown hidden"></div>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-num">12,400+</span><span class="stat-label">PGs Listed</span></div>
+          <div class="stat-sep"></div>
+          <div class="stat"><span class="stat-num">50+</span><span class="stat-label">Cities</span></div>
+          <div class="stat-sep"></div>
+          <div class="stat"><span class="stat-num">0</span><span class="stat-label">Broker Fee</span></div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-card floating">
+          <i class="fa-solid fa-shield-halved card-icon"></i>
+          <div><strong>Verified Listings</strong><br /><small>All PGs are verified</small></div>
+        </div>
+        <div class="hero-card floating delay-1">
+          <i class="fa-solid fa-bolt card-icon accent"></i>
+          <div><strong>Instant Connect</strong><br /><small>Chat with owners directly</small></div>
+        </div>
+        <div class="building-art">
+          <div class="building b1"></div>
+          <div class="building b2"></div>
+          <div class="building b3"></div>
+          <div class="building b4"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- POPULAR CITIES -->
+    <section class="section cities-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">Explore by City</p>
+          <h2 class="section-title">Popular Cities</h2>
+        </div>
+        <div class="cities-grid">
+          <a href="listings.html?city=delhi" class="city-card">
+            <div class="city-bg" style="background: linear-gradient(135deg,#f97316,#ef4444)"></div>
+            <div class="city-emoji">🏛️</div>
+            <h3>Delhi</h3>
+            <p>2,400+ PGs</p>
+          </a>
+          <a href="listings.html?city=mumbai" class="city-card">
+            <div class="city-bg" style="background: linear-gradient(135deg,#3b82f6,#6366f1)"></div>
+            <div class="city-emoji">🌆</div>
+            <h3>Mumbai</h3>
+            <p>1,800+ PGs</p>
+          </a>
+          <a href="listings.html?city=bangalore" class="city-card">
+            <div class="city-bg" style="background: linear-gradient(135deg,#10b981,#14b8a6)"></div>
+            <div class="city-emoji">🌿</div>
+            <h3>Bangalore</h3>
+            <p>3,100+ PGs</p>
+          </a>
+          <a href="listings.html?city=hyderabad" class="city-card">
+            <div class="city-bg" style="background: linear-gradient(135deg,#f59e0b,#f97316)"></div>
+            <div class="city-emoji">🕌</div>
+            <h3>Hyderabad</h3>
+            <p>900+ PGs</p>
+          </a>
+          <a href="listings.html?city=pune" class="city-card">
+            <div class="city-bg" style="background: linear-gradient(135deg,#8b5cf6,#ec4899)"></div>
+            <div class="city-emoji">🎓</div>
+            <h3>Pune</h3>
+            <p>1,200+ PGs</p>
+          </a>
+          <a href="listings.html?city=gurgaon" class="city-card">
+            <div class="city-bg" style="background: linear-gradient(135deg,#06b6d4,#3b82f6)"></div>
+            <div class="city-emoji">🏢</div>
+            <h3>Gurugram</h3>
+            <p>750+ PGs</p>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PGs -->
+    <section class="section featured-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">Hand-picked for you</p>
+          <h2 class="section-title">Featured PGs</h2>
+          <a href="listings.html" class="view-all">View All <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="pg-grid">
+
+          <div class="pg-card">
+            <div class="pg-img" style="background:linear-gradient(135deg,#667eea,#764ba2)">
+              <div class="pg-badge boys">Boys</div>
+              <div class="pg-price">₹8,500<span>/mo</span></div>
+              <div class="pg-img-art">🏠</div>
+            </div>
+            <div class="pg-body">
+              <h3>Shri Shyam PG</h3>
+              <p class="pg-loc"><i class="fa-solid fa-location-dot"></i> Sohna Rural, Haryana 122103</p>
+              <div class="pg-tags">
+                <span><i class="fa-solid fa-wifi"></i> WiFi</span>
+                <span><i class="fa-solid fa-utensils"></i> Meals</span>
+                <span><i class="fa-solid fa-snowflake"></i> AC</span>
+              </div>
+              <div class="pg-footer">
+                <div class="pg-rating"><i class="fa-solid fa-star"></i> 4.6</div>
+                <a href="detail.html" class="btn btn-sm">View Details</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- <div class="pg-card">
+          <div class="pg-img" style="background:linear-gradient(135deg,#f093fb,#f5576c)">
+            <div class="pg-badge girls">Girls</div>
+            <div class="pg-price">₹7,000<span>/mo</span></div>
+            <div class="pg-img-art">🏡</div>
+          </div>
+          <div class="pg-body">
+            <h3>SHAMBHU DAYAL PG</h3>
+            <p class="pg-loc"><i class="fa-solid fa-location-dot"></i> Sector 14, Gurugram</p>
+            <div class="pg-tags">
+              <span><i class="fa-solid fa-wifi"></i> WiFi</span>
+              <span><i class="fa-solid fa-shield-halved"></i> CCTV</span>
+              <span><i class="fa-solid fa-dumbbell"></i> Gym</span>
+            </div>
+            <div class="pg-footer">
+              <div class="pg-rating"><i class="fa-solid fa-star"></i> 4.8</div>
+              <a href="/detail.html" class="btn btn-sm">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pg-card">
+          <div class="pg-img" style="background:linear-gradient(135deg,#4facfe,#00f2fe)">
+            <div class="pg-badge unisex">Unisex</div>
+            <div class="pg-price">₹12,000<span>/mo</span></div>
+            <div class="pg-img-art">🏘️</div>
+          </div>
+          <div class="pg-body">
+            <h3>Urban Nest Co-Living</h3>
+            <p class="pg-loc"><i class="fa-solid fa-location-dot"></i> Bandra West, Mumbai</p>
+            <div class="pg-tags">
+              <span><i class="fa-solid fa-wifi"></i> WiFi</span>
+              <span><i class="fa-solid fa-car"></i> Parking</span>
+              <span><i class="fa-solid fa-snowflake"></i> AC</span>
+            </div>
+            <div class="pg-footer">
+              <div class="pg-rating"><i class="fa-solid fa-star"></i> 4.9</div>
+              <a href="detail.html" class="btn btn-sm">View Details</a>
+            </div>
+          </div>
+        </div>-->
+          <div class="pg-card">
+            <div class="pg-img" style="background:linear-gradient(135deg,#4facfe,#00f2fe)">
+              <div class="pg-badge boys">Boys</div>
+              <div class="pg-price">₹8,500<span>/mo</span></div>
+              <div class="pg-img-art">🏠</div>
+            </div>
+            <div class="pg-body">
+              <h3>SHAMBHU DAYAL PG</h3>
+              <p class="pg-loc"><i class="fa-solid fa-location-dot"></i> opp. kr mangalam university, Sohna, Haryana
+                122103
+
+              </p>
+              <div class="pg-tags">
+                <span><i class="fa-solid fa-wifi"></i> WiFi</span>
+                <span><i class="fa-solid fa-utensils"></i> Meals</span>
+                <span><i class="fa-solid fa-snowflake"></i> AC</span>
+              </div>
+              <div class="pg-footer">
+                <div class="pg-rating"><i class="fa-solid fa-star"></i> 4.6</div>
+                <a href="narayana.html" class="btn btn-sm">View Details</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="pg-card">
+            <div class="pg-img" style="background:linear-gradient(135deg,#667eea,#764ba2)">
+              <div class="pg-badge Unisex">Co-Ed</div>
+              <div class="pg-price">₹6,500<span>/mo</span></div>
+              <div class="pg-img-art">🏠</div>
+            </div>
+            <div class="pg-body">
+              <h3>SARPANCH PG
+              </h3>
+              <p class="pg-loc"><i class="fa-solid fa-location-dot"></i>Near gd goenka University, Haryana, 122103</p>
+              <div class="pg-tags">
+                <span><i class="fa-solid fa-wifi"></i> WiFi</span>
+                <span><i class="fa-solid fa-utensils"></i> Meals</span>
+                <span><i class="fa-solid fa-snowflake"></i> AC</span>
+              </div>
+              <div class="pg-footer">
+                <div class="pg-rating"><i class="fa-solid fa-star"></i> 4.6</div>
+                <a href="veda.html" class="btn btn-sm">View Details</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="pg-card">
+            <div class="pg-img" style="background:linear-gradient(135deg,#f093fb,#f5576c)">
+              <div class="pg-badge boys">Boys</div>
+              <div class="pg-price">₹8,500<span>/mo</span></div>
+              <div class="pg-img-art">🏠</div>
+            </div>
+            <div class="pg-body">
+              <h3>R.K. PG-Boy's PG</h3>
+              <p class="pg-loc"><i class="fa-solid fa-location-dot"></i>Chungi no 1, Sohna, Haryana 122103</p>
+              <div class="pg-tags">
+                <span><i class="fa-solid fa-wifi"></i> WiFi</span>
+                <span><i class="fa-solid fa-utensils"></i> Meals</span>
+                <span><i class="fa-solid fa-snowflake"></i> AC</span>
+              </div>
+              <div class="pg-footer">
+                <div class="pg-rating"><i class="fa-solid fa-star"></i> 4.6</div>
+                <a href="Aman.html" class="btn btn-sm">View Details</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="pg-card">
+            <div class="pg-img" style="background:linear-gradient(135deg,#667eea,#764ba2)">
+              <div class="pg-badge Unisex">Co-ed</div>
+              <div class="pg-price">₹8274<span>/mo</span></div>
+              <div class="pg-img-art">🏠</div>
+            </div>
+            <div class="pg-body">
+              <h3>Kk pg</h3>
+              <p class="pg-loc"><i class="fa-solid fa-location-dot"></i>Sohna Rural, Haryana 122103</p>
+              <div class="pg-tags">
+                <span><i class="fa-solid fa-wifi"></i> WiFi</span>
+                <span><i class="fa-solid fa-utensils"></i> Meals</span>
+                <span><i class="fa-solid fa-snowflake"></i> AC</span>
+              </div>
+              <div class="pg-footer">
+                <div class="pg-rating"><i class="fa-solid fa-star"></i> 4.6</div>
+                <a href="studytime.html" class="btn btn-sm">View Details</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="pg-card">
+            <div class="pg-img" style="background:linear-gradient(135deg,#4facfe,#00f2fe)">
+              <div class="pg-badge Boys">Boys</div>
+              <div class="pg-price">₹6,700<span>/mo</span></div>
+              <div class="pg-img-art">🏘️</div>
+            </div>
+            <div class="pg-body">
+              <h3>Aayush pg</h3>
+              <p class="pg-loc"><i class="fa-solid fa-location-dot"></i> Sohna Rural, Haryana 122103</p>
+              <div class="pg-tags">
+                <span><i class="fa-solid fa-wifi"></i> WiFi</span>
+                <span><i class="fa-solid fa-car"></i> Parking</span>
+                <span><i class="fa-solid fa-snowflake"></i> AC</span>
+              </div>
+              <div class="pg-footer">
+                <div class="pg-rating"><i class="fa-solid fa-star"></i> 4.9</div>
+                <a href="goldenGlow.html" class="btn btn-sm">View Details</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section how-section">
+      <div class="container">
+        <div class="section-header center">
+          <p class="section-tag">Simple Process</p>
+          <h2 class="section-title">How PGFinder Works</h2>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="step-num">01</div>
+            <div class="step-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h3>Search</h3>
+            <p>Enter your city or locality and filter by budget, gender, and amenities.</p>
+          </div>
+          <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="step">
+            <div class="step-num">02</div>
+            <div class="step-icon"><i class="fa-solid fa-eye"></i></div>
+            <h3>Explore</h3>
+            <p>Browse verified listings with photos, amenities, and honest reviews.</p>
+          </div>
+          <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="step">
+            <div class="step-num">03</div>
+            <div class="step-icon"><i class="fa-solid fa-phone"></i></div>
+            <h3>Connect</h3>
+            <p>Contact the owner directly — no middleman, no hidden broker fees.</p>
+          </div>
+          <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="step">
+            <div class="step-num">04</div>
+            <div class="step-icon"><i class="fa-solid fa-key"></i></div>
+            <h3>Move In</h3>
+            <p>Schedule a visit, finalise the deal and move into your new home!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section testimonials-section">
+      <div class="container">
+        <div class="section-header center">
+          <p class="section-tag">Happy Residents</p>
+          <h2 class="section-title">What People Say</h2>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial">
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <p>"Found my perfect PG in Koramangala within 2 days. No broker, direct owner contact — saved ₹15,000 in
+              brokerage!"</p>
+            <div class="testi-author">
+              <div class="testi-avatar" style="background:#667eea">P</div>
+              <div><strong>Priya Sharma</strong><small>Software Engineer, Bangalore</small></div>
+            </div>
+          </div>
+          <div class="testimonial featured-testi">
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <p>"As a student, budget was my biggest concern. PGFinder helped me filter exactly what I needed. The
+              listings
+              are genuine!"</p>
+            <div class="testi-author">
+              <div class="testi-avatar" style="background:#f5576c">R</div>
+              <div><strong>Rahul Verma</strong><small>Student, Delhi University</small></div>
+            </div>
+          </div>
+          <div class="testimonial">
+            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div>
+            <p>"I listed my PG on PGFinder and got 10 inquiries in the first week. Super easy to use and completely free
+              to list!"</p>
+            <div class="testi-author">
+              <div class="testi-avatar" style="background:#10b981">A</div>
+              <div><strong>Anjali Mehta</strong><small>PG Owner, Mumbai</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="index.html" class="logo" style="color:white">
+              <span class="logo-icon"><i class="fa-solid fa-house-chimney"></i></span>
+              PG<span class="logo-accent">Finder</span>
+            </a>
+            <p>India's most trusted platform for finding PG accommodations — without the broker hassle.</p>
+            <div class="socials">
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#"><i class="fa-brands fa-facebook"></i></a>
+              <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Explore</h4>
+            <a href="listings.html">Browse PGs</a>
+            <a href="listings.html">PGs in Delhi</a>
+            <a href="listings.html">PGs in Mumbai</a>
+            <a href="listings.html">PGs in Bangalore</a>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="#">Careers</a>
+            <a href="#">Blog</a>
+          </div>
+          <div class="footer-col">
+            <h4>Support</h4>
+            <a href="#">Help Center</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Report a PG</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2025 PGFinder. Made with ❤️ for students & professionals across India.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
